@@ -1,0 +1,6 @@
+{
+  "name": "Strikepoint",
+  "description": "A cross-platform 3D multiplayer shooting game featuring Battle Royale and Team Deathmatch across five distinct 3D environments with full operator customization, real-time WebSocket matchmaking, and desktop and mobile controls.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
